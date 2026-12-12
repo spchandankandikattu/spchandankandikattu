@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://spchandankandikattu.github.io/img/chandan-formal.jpg" width="150" alt="S P Chandan Kandikattu" style="border-radius:50%" />
-
 # Hi, I'm S P Chandan Kandikattu 👋
 
 ### Data Analyst · Data Scientist · AI Engineer
